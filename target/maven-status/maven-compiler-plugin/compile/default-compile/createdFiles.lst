@@ -1,0 +1,6 @@
+Crud\Ejemplar\Repository\ProductoRepository.class
+Crud\Ejemplar\Gestores\GestorProductos.class
+Crud\Ejemplar\Entity\Producto.class
+Crud\Ejemplar\Services\ProductoServices.class
+Crud\Ejemplar\EjemplarApplication.class
+Crud\Ejemplar\Dto\ProductoDto.class
